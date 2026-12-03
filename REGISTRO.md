@@ -55,3 +55,4 @@ Reinicio el 2026-10-14: se eliminó el historial anterior (queda en el historial
 | 2026-11-29 16:03 | API Mercado Público (activas) | [licitaciones_2026-11-29.xlsx](datos/diario/licitaciones_2026-11-29.xlsx) | 254 | 0 |
 | 2026-11-30 20:50 | API Mercado Público (activas) | [licitaciones_2026-11-30.xlsx](datos/diario/licitaciones_2026-11-30.xlsx) | 230 | 14 |
 | 2026-12-02 05:23 | API Mercado Público (activas) | [licitaciones_2026-12-02.xlsx](datos/diario/licitaciones_2026-12-02.xlsx) | 237 | 17 |
+| 2026-12-03 10:02 | API Mercado Público (activas) | [licitaciones_2026-12-03.xlsx](datos/diario/licitaciones_2026-12-03.xlsx) | 231 | 17 |
